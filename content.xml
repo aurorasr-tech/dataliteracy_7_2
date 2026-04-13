@@ -1,0 +1,2002 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604132116366MRVDF</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260413211636YXKGH8</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>M2 UD3. Fundamentos financieros para decidir mejor (2)</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Las reglas del juego financiero (para no jugar a ciegas)</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Aurora Sevillano</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>En esta unidad descubrirás las reglas básicas que están detrás de casi cualquier decisión financiera. Aprenderás a interpretar conceptos como interés, plazo, riesgo y rentabilidad no como fórmulas aisladas, sino como un sistema interconectado que influye en contratos, presupuestos, acuerdos y decisiones profesionales. El objetivo no es que hagas cálculos complejos, sino que desarrolles criterio: saber leer entre líneas, comparar alternativas con sentido y no tomar decisiones “a ciegas” en entornos donde los números importan.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776107785152</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnxkptw8-1mxx7sq6r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2- El Plazo: El Conejo que siempre va con prisa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2- El Plazo: El Conejo que siempre va con prisa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2- El Plazo: El Conejo que siempre va con prisa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2- El Plazo: El Conejo que siempre va con prisa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnxkptw8-1mxx7sq6r</odePageId>
+      <odeBlockId>block-1774606849303-dls5m74xg</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptw8-1mxx7sq6r</odePageId>
+          <odeBlockId>block-1774606849303-dls5m74xg</odeBlockId>
+          <odeIdeviceId>idevice-1774606849300-ivpqjmlnk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 41.408%; text-align: justify;">En el País de las Finanzas hay un personaje que no engaña, no manda y no grita… pero nunca se está quieto. Aparece mirando el reloj, suspira, acelera el paso y repite que no hay tiempo. Es el conejo Hasty, el conejo del plazo, siempre con prisa, siempre marcando el ritmo.</td>
+<td style="width: 58.592%; text-align: center;"><img src="{{context_path}}/content/resources/mceclip109.png" width="531" height="367" /></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;"><br /></p>
+<p style="text-align: justify;">El plazo en finanzas funciona un poco así:</p>
+<p style="text-align: justify;">No se ve, no hace ruido y parece inofensivo, pero lo cambia todo.</p>
+<p style="text-align: justify;"><strong>No es lo mismo tomar una decisión para cinco meses que para cinco años,</strong> aunque al principio los números parezcan iguales. El tiempo va haciendo su trabajo en segundo plano, incluso cuando parece que no pasa nada.</p>
+<p style="text-align: justify;">A<strong> corto plazo</strong>, muchas decisiones parecen fáciles:</p>
+<p style="text-align: justify;"><em> “Total, es poco tiempo”, “ya veremos más adelante”, “no pasa nada por esperar”</em>.</p>
+<p style="text-align: justify;">A<strong> largo plazo</strong>, en cambio, el mismo movimiento puede tener efectos muy distintos. El conejo sigue corriendo, el reloj sigue avanzando… y cuando te paras a mirar, el escenario ya no es el mismo.</p>
+<h5 style="text-align: center;"><strong>Por eso el plazo es una variable financiera clave</strong></h5>
+<p style="text-align: justify;">No empuja, no avisa y no pide permiso, pero determina cómo acaba la historia. Entenderlo no es ir más rápido, sino saber cuánto tiempo estás jugando y a qué ritmo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774606849300-ivpqjmlnk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 41.408%; text-align: justify;\">En el País de las Finanzas hay un personaje que no engaña, no manda y no grita… pero nunca se está quieto. Aparece mirando el reloj, suspira, acelera el paso y repite que no hay tiempo. Es el conejo Hasty, el conejo del plazo, siempre con prisa, siempre marcando el ritmo.</td>\n<td style=\"width: 58.592%; text-align: center;\"><img src=\"{{context_path}}/content/resources/mceclip109.png\" width=\"531\" height=\"367\" /></td>\n</tr>\n</tbody>\n</table>\n<p style=\"text-align: center;\"><br /></p>\n<p style=\"text-align: justify;\">El plazo en finanzas funciona un poco así:</p>\n<p style=\"text-align: justify;\">No se ve, no hace ruido y parece inofensivo, pero lo cambia todo.</p>\n<p style=\"text-align: justify;\"><strong>No es lo mismo tomar una decisión para cinco meses que para cinco años,</strong> aunque al principio los números parezcan iguales. El tiempo va haciendo su trabajo en segundo plano, incluso cuando parece que no pasa nada.</p>\n<p style=\"text-align: justify;\">A<strong> corto plazo</strong>, muchas decisiones parecen fáciles:</p>\n<p style=\"text-align: justify;\"><em> “Total, es poco tiempo”, “ya veremos más adelante”, “no pasa nada por esperar”</em>.</p>\n<p style=\"text-align: justify;\">A<strong> largo plazo</strong>, en cambio, el mismo movimiento puede tener efectos muy distintos. El conejo sigue corriendo, el reloj sigue avanzando… y cuando te paras a mirar, el escenario ya no es el mismo.</p>\n<h5 style=\"text-align: center;\"><strong>Por eso el plazo es una variable financiera clave</strong></h5>\n<p style=\"text-align: justify;\">No empuja, no avisa y no pide permiso, pero determina cómo acaba la historia. Entenderlo no es ir más rápido, sino saber cuánto tiempo estás jugando y a qué ritmo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptw8-1mxx7sq6r</odePageId>
+      <odeBlockId>block-1774607944501-4ucrezt8j</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptw8-1mxx7sq6r</odePageId>
+          <odeBlockId>block-1774607944501-4ucrezt8j</odeBlockId>
+          <odeIdeviceId>idevice-1774607944498-eo6ft7axv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Si nos fijamos en <strong>cuándo se producen los pagos o los cobros dentro de cada periodo</strong>, aparece una distinción sencilla, pero muy importante, entre los distintos tipos de operaciones: <strong>operaciones prepagables y operaciones pospagables.</strong></p>
+<p><a href="html/ideas-clave.html" id="link_1"><img src="{{context_path}}/content/resources/mceclip112.png" width="388" height="224" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774607944498-eo6ft7axv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Si nos fijamos en <strong>cuándo se producen los pagos o los cobros dentro de cada periodo</strong>, aparece una distinción sencilla, pero muy importante, entre los distintos tipos de operaciones: <strong>operaciones prepagables y operaciones pospagables.</strong></p>\n<p><a href=\"exe-node:page-mnfxiqpy-79lwlz7k9\" id=\"link_1\"><img src=\"{{context_path}}/content/resources/mceclip112.png\" width=\"388\" height=\"224\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnxkptw9-dg5ar83v3</odePageId>
+  <odeParentPageId>page-mnxkptw8-1mxx7sq6r</odeParentPageId>
+  <pageName>Ideas Clave</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ideas Clave</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ideas Clave</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnxkptw9-dg5ar83v3</odePageId>
+      <odeBlockId>block-1774607405236-ujorgx7y3</odeBlockId>
+      <blockName>El
+plazo no es solo “cuánto dura”, es &quot;cuándo pasan las cosas&quot;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptw9-dg5ar83v3</odePageId>
+          <odeBlockId>block-1774607405236-ujorgx7y3</odeBlockId>
+          <odeIdeviceId>idevice-1774607405235-6es11hv7i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4 style="text-align: center;"><strong>💡 Mensaje: el cuándo importa tanto como el cuánto.</strong></h4>
+<p><strong></strong></p>
+<p>Cuando hablamos de plazo, mucha gente piensa solo en la duración: “son 5 meses”, “son 3 años”, “es a 10 años”.</p>
+<p>Pero en finanzas el plazo <strong>no es solo cuánto tiempo, sino cuándo ocurren los pagos y los cobros. </strong>Y esto cambia por completo la lectura de cualquier decisión, aunque el importe sea el mismo.</p>
+<p>Porque no es lo mismo pagar hoy que pagar dentro de un año. Ni es lo mismo cobrar ahora que cobrar más tarde. A igualdad de cantidad, el tiempo modifica el valor real de lo que estás aceptando.</p>
+<p>Por eso, una pregunta muy práctica es:</p>
+<h4 style="text-align: center;"><strong>¿Cuándo pasa el dinero de mano?</strong></h4>
+<p><strong></strong></p>
+<p>Por ejemplo:</p>
+<ul>
+<li>no es lo mismo que te cobren al principio que al final,</li>
+<li>ni es lo mismo que te devuelvan el dinero poco a poco que de golpe al terminar.</li>
+</ul>
+<p>Dos ofertas pueden “parecer iguales” sobre el papel, pero si una te exige pagar antes o te hace esperar más para cobrar, ya no son tan iguales.</p>
+<p><strong>Ejemplos cotidianos: </strong></p>
+<ul>
+<li>imagina que te dicen “<em>te lo pago ahora</em>” <strong>frente a</strong> “<em>te lo pago en 12 meses</em>”.</li>
+<li>O “<em>te lo devuelvo en pequeños pagos cada mes</em>” <strong>frente a</strong> “<em>te lo devuelvo todo al final</em>”.</li>
+</ul>
+<p>El importe puede ser el mismo, pero la experiencia (y el impacto en tu bolsillo) no lo es.</p>
+<p>Quédate con esta idea, que es de las más importantes del plazo:</p>
+<h4 style="text-align: center;"><strong>el cuándo importa tanto como el cuánto.</strong></h4>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774607405235-6es11hv7i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4 style=\"text-align: center;\"><strong>💡 Mensaje: el cuándo importa tanto como el cuánto.</strong></h4>\n<p><strong></strong></p>\n<p>Cuando hablamos de plazo, mucha gente piensa solo en la duración: “son 5 meses”, “son 3 años”, “es a 10 años”.</p>\n<p>Pero en finanzas el plazo <strong>no es solo cuánto tiempo, sino cuándo ocurren los pagos y los cobros. </strong>Y esto cambia por completo la lectura de cualquier decisión, aunque el importe sea el mismo.</p>\n<p>Porque no es lo mismo pagar hoy que pagar dentro de un año. Ni es lo mismo cobrar ahora que cobrar más tarde. A igualdad de cantidad, el tiempo modifica el valor real de lo que estás aceptando.</p>\n<p>Por eso, una pregunta muy práctica es:</p>\n<h4 style=\"text-align: center;\"><strong>¿Cuándo pasa el dinero de mano?</strong></h4>\n<p><strong></strong></p>\n<p>Por ejemplo:</p>\n<ul>\n<li>no es lo mismo que te cobren al principio que al final,</li>\n<li>ni es lo mismo que te devuelvan el dinero poco a poco que de golpe al terminar.</li>\n</ul>\n<p>Dos ofertas pueden “parecer iguales” sobre el papel, pero si una te exige pagar antes o te hace esperar más para cobrar, ya no son tan iguales.</p>\n<p><strong>Ejemplos cotidianos: </strong></p>\n<ul>\n<li>imagina que te dicen “<em>te lo pago ahora</em>” <strong>frente a</strong> “<em>te lo pago en 12 meses</em>”.</li>\n<li>O “<em>te lo devuelvo en pequeños pagos cada mes</em>” <strong>frente a</strong> “<em>te lo devuelvo todo al final</em>”.</li>\n</ul>\n<p>El importe puede ser el mismo, pero la experiencia (y el impacto en tu bolsillo) no lo es.</p>\n<p>Quédate con esta idea, que es de las más importantes del plazo:</p>\n<h4 style=\"text-align: center;\"><strong>el cuándo importa tanto como el cuánto.</strong></h4>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptw9-dg5ar83v3</odePageId>
+      <odeBlockId>block-1774973325175-z3o8apmfx</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptw9-dg5ar83v3</odePageId>
+          <odeBlockId>block-1774973325175-z3o8apmfx</odeBlockId>
+          <odeIdeviceId>idevice-1774973325174-r904b20w0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><a href="operaciones-prepagables-y-postpagables.html" id="link_6"><img src="{{context_path}}/content/resources/mceclip23_1.png" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774973325174-r904b20w0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><a href=\"exe-node:page-mnd1y1cy-shjs1cpfj\" id=\"link_6\"><img src=\"{{context_path}}/content/resources/mceclip23_1.png\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+  <odeParentPageId>page-mnxkptw8-1mxx7sq6r</odeParentPageId>
+  <pageName>Operaciones Prepagables y Postpagables</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Operaciones Prepagables y Postpagables</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Operaciones Prepagables y Postpagables</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+      <odeBlockId>block-1774608056550-b7qxyxe43</odeBlockId>
+      <blockName>Concepto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+          <odeBlockId>block-1774608056550-b7qxyxe43</odeBlockId>
+          <odeIdeviceId>idevice-1774608056549-wvukh8ba2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>importante: operaciones prepagables y pospagables.</p>
+<p>En una operación prepagable, el dinero se paga o se cobra al inicio del periodo. Por ejemplo, cuando pagas un alquiler por adelantado al comenzar el mes, o cuando abonas un servicio antes de usarlo. En cambio, en una operación pospagable, el dinero se mueve al final del periodo, como ocurre cuando pagas después de haber disfrutado del servicio o cuando cobras una vez que el tiempo ya ha pasado.</p>
+<p>Esta diferencia puede parecer menor, pero no lo es. Pagar antes o pagar después cambia el impacto real de una decisión, aunque la cantidad sea la misma. El plazo, una vez más, está actuando en segundo plano.</p>
+<p>🧠 NOTA</p>
+<p>En las operaciones prepagables, el dinero sale antes de que pase el tiempo.<br />👉 Pagas primero y disfrutas después.<br />En las operaciones pospagables, primero pasa el tiempo y luego se mueve el dinero.<br />👉 Usas ahora y pagas (o cobras) después.</p>
+<p>Esto no es una rareza financiera: es lo normal en la vida diaria.<br />Lo importante es ser consciente de en qué lado está cada decisión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774608056549-wvukh8ba2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>importante: operaciones prepagables y pospagables.</p>\n<p>En una operación prepagable, el dinero se paga o se cobra al inicio del periodo. Por ejemplo, cuando pagas un alquiler por adelantado al comenzar el mes, o cuando abonas un servicio antes de usarlo. En cambio, en una operación pospagable, el dinero se mueve al final del periodo, como ocurre cuando pagas después de haber disfrutado del servicio o cuando cobras una vez que el tiempo ya ha pasado.</p>\n<p>Esta diferencia puede parecer menor, pero no lo es. Pagar antes o pagar después cambia el impacto real de una decisión, aunque la cantidad sea la misma. El plazo, una vez más, está actuando en segundo plano.</p>\n<p>🧠 NOTA</p>\n<p>En las operaciones prepagables, el dinero sale antes de que pase el tiempo.<br />👉 Pagas primero y disfrutas después.<br />En las operaciones pospagables, primero pasa el tiempo y luego se mueve el dinero.<br />👉 Usas ahora y pagas (o cobras) después.</p>\n<p>Esto no es una rareza financiera: es lo normal en la vida diaria.<br />Lo importante es ser consciente de en qué lado está cada decisión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+      <odeBlockId>block-1774608098582-6ewpvsih9</odeBlockId>
+      <blockName>📊
+Operaciones prepagables y pospagables en la vida cotidiana</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+          <odeBlockId>block-1774608098582-6ewpvsih9</odeBlockId>
+          <odeIdeviceId>idevice-1774608098581-3zxw61v0j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 66.0377%;"><img src="{{context_path}}/content/resources/mceclip110.png" width="702" height="672" /></td>
+<td style="width: 33.9623%;"><img src="{{context_path}}/content/resources/mceclip117.png" width="365" height="364" /></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>Veamoslo con un ejemplo....</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774608098581-3zxw61v0j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 66.0377%;\"><img src=\"{{context_path}}/content/resources/mceclip110.png\" width=\"702\" height=\"672\" /></td>\n<td style=\"width: 33.9623%;\"><img src=\"{{context_path}}/content/resources/mceclip117.png\" width=\"365\" height=\"364\" /></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>Veamoslo con un ejemplo....</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+      <odeBlockId>block-1774608461790-hia8h8xco</odeBlockId>
+      <blockName>Ejemplo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+          <odeBlockId>block-1774608461790-hia8h8xco</odeBlockId>
+          <odeIdeviceId>idevice-1774608461789-6ocbbuwst</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Letizia es estudiante y, como cada curso, alquila un piso durante los 9 meses que dura el año académico, del 1 de septiembre al 1 de junio. El contrato es el de toda la vida: <strong>alquiler prepagable.</strong></p>
+<h4 style="text-align: center;"><strong>Eso significa que cada mes paga el alquiler al empezar el mes, antes de vivirlo.</strong></h4>
+<p><br /></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/mceclip113.png" width="658" height="223" /></p>
+<p>En la gráfica se ve el paso del tiempo mes a mes.</p>
+<p>Cada “huequito” del eje del tiempo entre rayita y rayita representa un mes completo, y dentro de cada mes hay siempre dos momentos clave: el inicio del mes (el día 1) y el final del mes (el último día).</p>
+<p>En una representación como esta, la rayita que marca el final de un mes coincide exactamente con la rayita que marca el comienzo del siguiente. No son dos puntos distintos, es el mismo instante visto desde dos meses consecutivos.</p>
+<p></p>
+<p><br /></p>
+<p><strong>Por ejemplo, </strong>donde pone septiembre representa el 1 de septiembre y donde pone octubre representa el 30 de septiembre y el 1 de Octubre.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/mceclip114.png" width="603" height="73" /></p>
+<p>En cada marca aparece una pequeña casa, que representa un mes de alquiler ya pagado por adelantado. Alicia paga el 1 de septiembre para vivir todo septiembre, paga el 1 de octubre para vivir octubre… y así sucesivamente hasta que hace el último pago el 1 de mayo para disfrutarlo hasta el 31 de mayo (momento que coincide con el 1 de junio).</p>
+<p><strong>Fíjate en un detalle importante: en junio, julio y agosto ya no hay casitas. </strong>El curso ha terminado, Alicia se va del piso y deja de pagar.</p>
+<ul>
+<li>El plazo del contrato marca claramente cuándo empieza y cuándo acaba la decisión,</li>
+<li>y el hecho de que sea prepagable indica cuándo sale el dinero de su bolsillo.</li>
+</ul>
+<p><br /></p>
+<p><br /></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/mceclip116.png" /></p>
+<p>Esta gráfica no está contando números, <strong>está contando una historia </strong>muy cotidiana:</p>
+<p>Alicia no paga “cuando puede” ni “cuando le acuerdan”, <strong>paga al principio de cada mes</strong>, porque así funciona el alquiler. Y aunque todos los meses parezcan iguales, <strong>el momento del pago</strong> —al principio— <strong>es una parte clave de la decisión financiera:</strong></p>
+<h4 style="text-align: center;">Alicia tiene que tener el dinero disponible antes de empezar a vivir ese mes, no después.</h4>
+<p><br /></p>
+<p>Está pagando por adelantado, y <strong>eso condiciona su organización</strong>, su cuenta bancaria y su tranquilidad.</p>
+<p>Entender este detalle es importante porque <strong>muchas decisiones financieras no fallan por el importe, sino por el momento</strong>. Saber cuándo tienes que disponer del dinero te ayuda a anticiparte, a no llevarte sorpresas y a tomar decisiones más ajustadas a tu realidad.</p>
+<h4 style="text-align: center;"><strong>El plazo, una vez más, no se ve… pero manda.</strong></h4>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774608461789-6ocbbuwst","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Letizia es estudiante y, como cada curso, alquila un piso durante los 9 meses que dura el año académico, del 1 de septiembre al 1 de junio. El contrato es el de toda la vida: <strong>alquiler prepagable.</strong></p>\n<h4 style=\"text-align: center;\"><strong>Eso significa que cada mes paga el alquiler al empezar el mes, antes de vivirlo.</strong></h4>\n<p><br /></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/mceclip113.png\" width=\"658\" height=\"223\" /></p>\n<p>En la gráfica se ve el paso del tiempo mes a mes.</p>\n<p>Cada “huequito” del eje del tiempo entre rayita y rayita representa un mes completo, y dentro de cada mes hay siempre dos momentos clave: el inicio del mes (el día 1) y el final del mes (el último día).</p>\n<p>En una representación como esta, la rayita que marca el final de un mes coincide exactamente con la rayita que marca el comienzo del siguiente. No son dos puntos distintos, es el mismo instante visto desde dos meses consecutivos.</p>\n<p></p>\n<p><br /></p>\n<p><strong>Por ejemplo, </strong>donde pone septiembre representa el 1 de septiembre y donde pone octubre representa el 30 de septiembre y el 1 de Octubre.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip114.png\" width=\"603\" height=\"73\" /></p>\n<p>En cada marca aparece una pequeña casa, que representa un mes de alquiler ya pagado por adelantado. Alicia paga el 1 de septiembre para vivir todo septiembre, paga el 1 de octubre para vivir octubre… y así sucesivamente hasta que hace el último pago el 1 de mayo para disfrutarlo hasta el 31 de mayo (momento que coincide con el 1 de junio).</p>\n<p><strong>Fíjate en un detalle importante: en junio, julio y agosto ya no hay casitas. </strong>El curso ha terminado, Alicia se va del piso y deja de pagar.</p>\n<ul>\n<li>El plazo del contrato marca claramente cuándo empieza y cuándo acaba la decisión,</li>\n<li>y el hecho de que sea prepagable indica cuándo sale el dinero de su bolsillo.</li>\n</ul>\n<p><br /></p>\n<p><br /></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/mceclip116.png\" /></p>\n<p>Esta gráfica no está contando números, <strong>está contando una historia </strong>muy cotidiana:</p>\n<p>Alicia no paga “cuando puede” ni “cuando le acuerdan”, <strong>paga al principio de cada mes</strong>, porque así funciona el alquiler. Y aunque todos los meses parezcan iguales, <strong>el momento del pago</strong> —al principio— <strong>es una parte clave de la decisión financiera:</strong></p>\n<h4 style=\"text-align: center;\">Alicia tiene que tener el dinero disponible antes de empezar a vivir ese mes, no después.</h4>\n<p><br /></p>\n<p>Está pagando por adelantado, y <strong>eso condiciona su organización</strong>, su cuenta bancaria y su tranquilidad.</p>\n<p>Entender este detalle es importante porque <strong>muchas decisiones financieras no fallan por el importe, sino por el momento</strong>. Saber cuándo tienes que disponer del dinero te ayuda a anticiparte, a no llevarte sorpresas y a tomar decisiones más ajustadas a tu realidad.</p>\n<h4 style=\"text-align: center;\"><strong>El plazo, una vez más, no se ve… pero manda.</strong></h4>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+      <odeBlockId>block-1774609203628-z1x6gjp2n</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+          <odeBlockId>block-1774609203628-z1x6gjp2n</odeBlockId>
+          <odeIdeviceId>idevice-1774609203626-b52yuuslt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Por eso, cuando se usan gráficas financieras, no se trata de memorizar símbolos, sino de entender qué está pasando en el tiempo. Saber leer estas líneas y estos momentos es fundamental para no perderse: muchas decisiones financieras cambian solo por mover un pago del principio al final del periodo.</p>
+<p>Aprender a interpretar bien una gráfica temporal es una de las habilidades básicas para entender finanzas sin necesidad de hacer cuentas.</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 49.9548%;">El conejo Hasty sonríe satisfecho 🐇⏱️: el tiempo está bien marcado… y el dinero también.</td>
+<td style="width: 49.9548%;"><img src="{{context_path}}/content/resources/mceclip118.png" /></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774609203626-b52yuuslt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Por eso, cuando se usan gráficas financieras, no se trata de memorizar símbolos, sino de entender qué está pasando en el tiempo. Saber leer estas líneas y estos momentos es fundamental para no perderse: muchas decisiones financieras cambian solo por mover un pago del principio al final del periodo.</p>\n<p>Aprender a interpretar bien una gráfica temporal es una de las habilidades básicas para entender finanzas sin necesidad de hacer cuentas.</p>\n<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9548%;\">El conejo Hasty sonríe satisfecho 🐇⏱️: el tiempo está bien marcado… y el dinero también.</td>\n<td style=\"width: 49.9548%;\"><img src=\"{{context_path}}/content/resources/mceclip118.png\" /></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+      <odeBlockId>block-1774609449230-xzjiwpgu0</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwa-8ttwjotj3</odePageId>
+          <odeBlockId>block-1774609449230-xzjiwpgu0</odeBlockId>
+          <odeIdeviceId>idevice-1774609449228-4vkbf0t0v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ahora imaginemos que, además de estudiar, Alicia tiene un trabajillo para ayudar a pagar el alquiler, los apuntes y algún café de más. No cobra cuando empieza el mes, ni cuando firma el contrato, ni “por adelantado”. Cobra al final de cada mes, una vez que ya ha trabajado todos esos días.</p>
+<p><strong>Eso es una operación pospagable.</strong></p>
+<p style="text-align: center;"><a href="operaciones-pospagables.html"><strong id="link_29"><img src="{{context_path}}/content/resources/mceclip121.png" width="368" height="203" /></strong></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774609449228-4vkbf0t0v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ahora imaginemos que, además de estudiar, Alicia tiene un trabajillo para ayudar a pagar el alquiler, los apuntes y algún café de más. No cobra cuando empieza el mes, ni cuando firma el contrato, ni “por adelantado”. Cobra al final de cada mes, una vez que ya ha trabajado todos esos días.</p>\n<p><strong>Eso es una operación pospagable.</strong></p>\n<p style=\"text-align: center;\"><a href=\"exe-node:page-1774609898315-scyv6ord8\"><strong id=\"link_29\"><img src=\"{{context_path}}/content/resources/mceclip121.png\" width=\"368\" height=\"203\" /></strong></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnxkptwa-iaxyv8f8q</odePageId>
+  <odeParentPageId>page-mnxkptwa-8ttwjotj3</odeParentPageId>
+  <pageName>Operaciones Pospagables</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Operaciones Pospagables</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Operaciones Pospagables</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnxkptwa-iaxyv8f8q</odePageId>
+      <odeBlockId>block-1774609905908-qspg73po2</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwa-iaxyv8f8q</odePageId>
+          <odeBlockId>block-1774609905908-qspg73po2</odeBlockId>
+          <odeIdeviceId>idevice-1774609905907-eppvrr24w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip120.png" width="803" height="226" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>La gráfica lo muestra de forma sencilla:</p>
+<p>Alicia trabaja durante septiembre… y cobra a final de septiembre. Trabaja en octubre… y cobra a final de octubre.</p>
+<p>El dinero aparece después de que el tiempo haya pasado. Cada fajo de billetes representa un mes ya trabajado y ya terminado.</p>
+<p></p>
+<p></p>
+<p>Aquí el plazo juega al revés que en el alquiler. Alicia no necesita tener el dinero antes de empezar el mes, pero <strong>sí necesita aguantar todo el mes sin cobrar.</strong> El esfuerzo va primero, el dinero llega después. Y aunque el importe mensual sea siempre el mismo, el momento en el que entra en la cuenta cambia por completo cómo se organiza.</p>
+<p>Por eso decimos que <strong>una operación pospagable no es “mejor” ni “peor” que una prepagable, pero sí exige otra planificación</strong>.</p>
+<p>Entender si cobras antes o después, si pagas antes o después, es clave para no mezclar ingresos y gastos como si fueran lo mismo.</p>
+<h4 style="text-align: center;"><strong> El plazo no solo dice cuánto dura algo, también dice cuándo ocurre.</strong></h4>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774609905907-eppvrr24w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip120.png\" width=\"803\" height=\"226\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>La gráfica lo muestra de forma sencilla:</p>\n<p>Alicia trabaja durante septiembre… y cobra a final de septiembre. Trabaja en octubre… y cobra a final de octubre.</p>\n<p>El dinero aparece después de que el tiempo haya pasado. Cada fajo de billetes representa un mes ya trabajado y ya terminado.</p>\n<p></p>\n<p></p>\n<p>Aquí el plazo juega al revés que en el alquiler. Alicia no necesita tener el dinero antes de empezar el mes, pero <strong>sí necesita aguantar todo el mes sin cobrar.</strong> El esfuerzo va primero, el dinero llega después. Y aunque el importe mensual sea siempre el mismo, el momento en el que entra en la cuenta cambia por completo cómo se organiza.</p>\n<p>Por eso decimos que <strong>una operación pospagable no es “mejor” ni “peor” que una prepagable, pero sí exige otra planificación</strong>.</p>\n<p>Entender si cobras antes o después, si pagas antes o después, es clave para no mezclar ingresos y gastos como si fueran lo mismo.</p>\n<h4 style=\"text-align: center;\"><strong> El plazo no solo dice cuánto dura algo, también dice cuándo ocurre.</strong></h4>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwa-iaxyv8f8q</odePageId>
+      <odeBlockId>block-1774610078789-j7jb8ryd2</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwa-iaxyv8f8q</odePageId>
+          <odeBlockId>block-1774610078789-j7jb8ryd2</odeBlockId>
+          <odeIdeviceId>idevice-1774610078788-y98tlg2ye</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Conviene no confundir estos conceptos con otros distintos, aunque relacionados: <strong>operaciones anticipadas y diferidas. </strong></p>
+<p><a href="operaciones-diferidas-y-anticipadas.html"><strong id="link_30"><img src="{{context_path}}/content/resources/mceclip122.png" width="359" height="224" style="display: block; margin-left: auto; margin-right: auto;" /></strong></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774610078788-y98tlg2ye","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Conviene no confundir estos conceptos con otros distintos, aunque relacionados: <strong>operaciones anticipadas y diferidas. </strong></p>\n<p><a href=\"exe-node:page-1774610333992-k4xpkzlwy\"><strong id=\"link_30\"><img src=\"{{context_path}}/content/resources/mceclip122.png\" width=\"359\" height=\"224\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></strong></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+  <odeParentPageId>page-mnxkptw8-1mxx7sq6r</odeParentPageId>
+  <pageName>Operaciones diferidas y anticipadas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Operaciones diferidas y anticipadas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Operaciones diferidas y anticipadas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+      <odeBlockId>block-1774610349598-zzg3xkthu</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+          <odeBlockId>block-1774610349598-zzg3xkthu</odeBlockId>
+          <odeIdeviceId>idevice-1774610349597-eoyzf01x3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí ya no hablamos de si se paga al principio o al final de cada periodo, sino de <strong>cuándo empieza realmente una operación o en qué momento se valora su resultado.</strong></p>
+<ul>
+<li>Una operación <strong>diferida </strong>es aquella en la que el acuerdo existe, pero <strong>los pagos o cobros comienzan más adelante</strong>. Por ejemplo, cuando se reconoce un ingreso mensual, pero se establece que no empezará a cobrarse hasta dentro de un tiempo.</li>
+<li>En una operación <strong>anticipada</strong>, en cambio, el flujo de dinero ya ha ocurrido, pero<strong> la decisión relevante o la valoración se hace después, en un momento posterior al final</strong> de esos movimientos.</li>
+</ul>
+<p> </p>
+<p>Veamoslo de nuevo con ejemplos:</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774610349597-eoyzf01x3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí ya no hablamos de si se paga al principio o al final de cada periodo, sino de <strong>cuándo empieza realmente una operación o en qué momento se valora su resultado.</strong></p>\n<ul>\n<li>Una operación <strong>diferida </strong>es aquella en la que el acuerdo existe, pero <strong>los pagos o cobros comienzan más adelante</strong>. Por ejemplo, cuando se reconoce un ingreso mensual, pero se establece que no empezará a cobrarse hasta dentro de un tiempo.</li>\n<li>En una operación <strong>anticipada</strong>, en cambio, el flujo de dinero ya ha ocurrido, pero<strong> la decisión relevante o la valoración se hace después, en un momento posterior al final</strong> de esos movimientos.</li>\n</ul>\n<p> </p>\n<p>Veamoslo de nuevo con ejemplos:</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+      <odeBlockId>block-1774610498726-j9j8d5bv0</odeBlockId>
+      <blockName>Ejemplo de operación diferida</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+          <odeBlockId>block-1774610498726-j9j8d5bv0</odeBlockId>
+          <odeIdeviceId>idevice-1774610498725-1z7pzq3v7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Imagina que Letizia recibe una noticia inesperada: ha heredado un dinero. No es una promesa vaga ni un “ya veremos”, la herencia existe, está reconocida y es suya. Pero hay una condición muy clara: no puede empezar a cobrarla hasta que termine la carrera, dentro de cuatro años.</p>
+<p><img src="{{context_path}}/content/resources/mceclip123.png" width="662" height="350" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><br /></p>
+<p style="text-align: justify;">Eso es exactamente una operación diferida. La decisión está tomada desde el principio, el derecho existe desde el momento cero, pero <strong>el dinero no empieza a aparecer hasta más adelante.</strong></p>
+<p style="text-align: justify;">Durante esos primeros años, Letizia sabe que la herencia llegará… pero no puede contar con ella para pagar el alquiler, los apuntes o el café de cada mañana.</p>
+<p><br /></p>
+<p>La gráfica lo cuenta de un vistazo: Alicia está en el punto inicial, el tiempo avanza, pasan los años… y no es hasta el momento marcado cuando empiezan a aparecer los fajos de billetes. El plazo no solo dice cuánto dura algo, sino cuándo empieza de verdad.</p>
+<p><br /></p>
+<p style="text-align: justify;">Este tipo de situaciones son muy habituales en finanzas: herencias, becas condicionadas, ingresos futuros, derechos que existen, pero no son todavía utilizables.</p>
+<p>Y aquí está la clave: <strong>una operación diferida no es mejor ni peor, pero exige tener claro que, aunque “exista”, no está disponible aún.</strong></p>
+<p><br /></p>
+<p style="text-align: justify;">Entender esto evita muchos malentendidos. Porque <strong>contar con un dinero que todavía no puedes usar es una de las formas más rápidas de tomar malas decisiones</strong>.</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 63.0365%;">El conejo Hasty vuelve a mirar el reloj 🐇⏳: no todo lo que es tuyo, lo es ahora.</td>
+<td style="width: 36.9635%;"><img src="{{context_path}}/content/resources/mceclip125.png" width="254" height="216" /></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774610498725-1z7pzq3v7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Imagina que Letizia recibe una noticia inesperada: ha heredado un dinero. No es una promesa vaga ni un “ya veremos”, la herencia existe, está reconocida y es suya. Pero hay una condición muy clara: no puede empezar a cobrarla hasta que termine la carrera, dentro de cuatro años.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip123.png\" width=\"662\" height=\"350\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><br /></p>\n<p style=\"text-align: justify;\">Eso es exactamente una operación diferida. La decisión está tomada desde el principio, el derecho existe desde el momento cero, pero <strong>el dinero no empieza a aparecer hasta más adelante.</strong></p>\n<p style=\"text-align: justify;\">Durante esos primeros años, Letizia sabe que la herencia llegará… pero no puede contar con ella para pagar el alquiler, los apuntes o el café de cada mañana.</p>\n<p><br /></p>\n<p>La gráfica lo cuenta de un vistazo: Alicia está en el punto inicial, el tiempo avanza, pasan los años… y no es hasta el momento marcado cuando empiezan a aparecer los fajos de billetes. El plazo no solo dice cuánto dura algo, sino cuándo empieza de verdad.</p>\n<p><br /></p>\n<p style=\"text-align: justify;\">Este tipo de situaciones son muy habituales en finanzas: herencias, becas condicionadas, ingresos futuros, derechos que existen, pero no son todavía utilizables.</p>\n<p>Y aquí está la clave: <strong>una operación diferida no es mejor ni peor, pero exige tener claro que, aunque “exista”, no está disponible aún.</strong></p>\n<p><br /></p>\n<p style=\"text-align: justify;\">Entender esto evita muchos malentendidos. Porque <strong>contar con un dinero que todavía no puedes usar es una de las formas más rápidas de tomar malas decisiones</strong>.</p>\n<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 63.0365%;\">El conejo Hasty vuelve a mirar el reloj 🐇⏳: no todo lo que es tuyo, lo es ahora.</td>\n<td style=\"width: 36.9635%;\"><img src=\"{{context_path}}/content/resources/mceclip125.png\" width=\"254\" height=\"216\" /></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+      <odeBlockId>block-1774610627749-5ldozlwpu</odeBlockId>
+      <blockName>Ejemplo de operación anticipada</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+          <odeBlockId>block-1774610627749-5ldozlwpu</odeBlockId>
+          <odeIdeviceId>idevice-1774610627749-vjuh51s03</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante toda la carrera, Letizia tuvo claro que quería regalarse algo grande al final: un viaje al Caribe. No sabía exactamente cuándo podría ir, pero sí sabía una cosa: cuando llegara el momento, quería tener el dinero preparado. Así que, mientras estudiaba, fue ahorrando poco a poco. Mes a mes, curso a curso, iba guardando dinero con un objetivo claro en la cabeza, aunque todavía quedara lejos.</p>
+<p>Eso es un <strong>ahorro anticipado</strong>. El esfuerzo económico ocurre antes, durante un periodo concreto, pero el disfrute —el viaje, en este caso— llega después, incluso bastante tiempo después de que el ahorro haya terminado. Letizia termina la carrera, empieza a trabajar, pasan un par de años… y solo entonces, cuando por fin tiene tiempo, utiliza ese dinero para irse al Caribe.</p>
+<p><img src="{{context_path}}/content/resources/mceclip124.png" width="660" height="339" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>En esta historia el plazo es clave:</p>
+<p style="text-align: justify;"><strong>el dinero se va acumulando al principio, se queda “quieto” durante un tiempo y se usa más adelante</strong>.</p>
+<p style="text-align: justify;">Por eso decimos que es una <strong>operación anticipada: </strong></p>
+<p style="text-align: justify;">primero haces el esfuerzo, luego esperas, y solo al final disfrutas del resultado.</p>
+<p style="text-align: justify;">Entender esto ayuda a no confundir cuándo se hacen los pagos, cuándo se generan los ahorros y cuándo se obtiene realmente el beneficio, algo fundamental para no perderse en las gráficas financieras y saber leer bien lo que te están contando.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774610627749-vjuh51s03","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante toda la carrera, Letizia tuvo claro que quería regalarse algo grande al final: un viaje al Caribe. No sabía exactamente cuándo podría ir, pero sí sabía una cosa: cuando llegara el momento, quería tener el dinero preparado. Así que, mientras estudiaba, fue ahorrando poco a poco. Mes a mes, curso a curso, iba guardando dinero con un objetivo claro en la cabeza, aunque todavía quedara lejos.</p>\n<p>Eso es un <strong>ahorro anticipado</strong>. El esfuerzo económico ocurre antes, durante un periodo concreto, pero el disfrute —el viaje, en este caso— llega después, incluso bastante tiempo después de que el ahorro haya terminado. Letizia termina la carrera, empieza a trabajar, pasan un par de años… y solo entonces, cuando por fin tiene tiempo, utiliza ese dinero para irse al Caribe.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip124.png\" width=\"660\" height=\"339\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>En esta historia el plazo es clave:</p>\n<p style=\"text-align: justify;\"><strong>el dinero se va acumulando al principio, se queda “quieto” durante un tiempo y se usa más adelante</strong>.</p>\n<p style=\"text-align: justify;\">Por eso decimos que es una <strong>operación anticipada: </strong></p>\n<p style=\"text-align: justify;\">primero haces el esfuerzo, luego esperas, y solo al final disfrutas del resultado.</p>\n<p style=\"text-align: justify;\">Entender esto ayuda a no confundir cuándo se hacen los pagos, cuándo se generan los ahorros y cuándo se obtiene realmente el beneficio, algo fundamental para no perderse en las gráficas financieras y saber leer bien lo que te están contando.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+      <odeBlockId>block-1774611150333-7aqkl5m4e</odeBlockId>
+      <blockName>Idea Clave</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+          <odeBlockId>block-1774611150333-7aqkl5m4e</odeBlockId>
+          <odeIdeviceId>idevice-1774611150332-bccleljr0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>En finanzas, el tiempo no es un detalle, es parte esencial de la decisión. </strong></p>
+<p>No basta con saber cuánto se paga o cuánto se cobra; <strong>hay que entender cuándo ocurre cada cosa.</strong></p>
+<p>Por eso es tan importante distinguir bien estos cuatro conceptos:</p>
+<ul>
+<li>Prepagable y pospagable nos hablan de cuándo se paga o se cobra dentro de cada periodo: si el dinero sale o entra al principio del mes o cuando ese mes ya ha pasado.</li>
+<li>En cambio, anticipada y diferida se refieren a cuándo empieza realmente la operación o cuándo se evalúa: si los pagos o cobros comienzan de inmediato o si se posponen en el tiempo, aunque la decisión ya esté tomada.</li>
+</ul>
+<p>No son matices técnicos ni palabras para especialistas. Son <strong>claves muy prácticas para entender qué estás aceptando, en qué momento va a afectar a tu bolsillo y por qué dos decisiones que “parecen iguales” pueden no serlo en absoluto cuando se miran con un poco más de atención al tiempo</strong>.</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 74.5249%;">Porque, en el País de las Finanzas, el conejo siempre sigue corriendo… y más vale saber en qué momento cae tu grano de arena ⏳🐇</td>
+<td style="width: 25.4751%;"><img src="{{context_path}}/content/resources/mceclip127.png" /></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774611150332-bccleljr0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>En finanzas, el tiempo no es un detalle, es parte esencial de la decisión. </strong></p>\n<p>No basta con saber cuánto se paga o cuánto se cobra; <strong>hay que entender cuándo ocurre cada cosa.</strong></p>\n<p>Por eso es tan importante distinguir bien estos cuatro conceptos:</p>\n<ul>\n<li>Prepagable y pospagable nos hablan de cuándo se paga o se cobra dentro de cada periodo: si el dinero sale o entra al principio del mes o cuando ese mes ya ha pasado.</li>\n<li>En cambio, anticipada y diferida se refieren a cuándo empieza realmente la operación o cuándo se evalúa: si los pagos o cobros comienzan de inmediato o si se posponen en el tiempo, aunque la decisión ya esté tomada.</li>\n</ul>\n<p>No son matices técnicos ni palabras para especialistas. Son <strong>claves muy prácticas para entender qué estás aceptando, en qué momento va a afectar a tu bolsillo y por qué dos decisiones que “parecen iguales” pueden no serlo en absoluto cuando se miran con un poco más de atención al tiempo</strong>.</p>\n<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 74.5249%;\">Porque, en el País de las Finanzas, el conejo siempre sigue corriendo… y más vale saber en qué momento cae tu grano de arena ⏳🐇</td>\n<td style=\"width: 25.4751%;\"><img src=\"{{context_path}}/content/resources/mceclip127.png\" /></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+      <odeBlockId>block-1774975721480-69mt7tk32</odeBlockId>
+      <blockName>🎬▶️🍿</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+          <odeBlockId>block-1774975721480-69mt7tk32</odeBlockId>
+          <odeIdeviceId>idevice-1774975721479-58v1m8jii</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 71.6466%;">
+<p>Para que te quede todo muy claro he enviado al conejo Hasty a Hollywood y te lo va a resumir en el siguiente corto.</p>
+<p>Toma asiento, coge las palomitas y dale al play 🎬🍿</p>
+</td>
+<td style="width: 28.3534%;"><img src="{{context_path}}/content/resources/mceclip25_1.png" width="256" height="373" style="display: block; margin-left: auto; margin-right: auto;" /></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/IUiwxgvjxOY" allowfullscreen="allowfullscreen"></iframe></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774975721479-58v1m8jii","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 71.6466%;\">\n<p>Para que te quede todo muy claro he enviado al conejo Hasty a Hollywood y te lo va a resumir en el siguiente corto.</p>\n<p>Toma asiento, coge las palomitas y dale al play 🎬🍿</p>\n</td>\n<td style=\"width: 28.3534%;\"><img src=\"{{context_path}}/content/resources/mceclip25_1.png\" width=\"256\" height=\"373\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/IUiwxgvjxOY\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+      <odeBlockId>block-1774611779809-cn7j7qdhz</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-zyjipsjbj</odePageId>
+          <odeBlockId>block-1774611779809-cn7j7qdhz</odeBlockId>
+          <odeIdeviceId>idevice-1774611779805-neif9vslw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="corto-y-largo-plazo.html" id="link_31"><img src="{{context_path}}/content/resources/mceclip128.png" width="314" height="222" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774611779805-neif9vslw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"exe-node:page-1774611809654-dljfkaux3\" id=\"link_31\"><img src=\"{{context_path}}/content/resources/mceclip128.png\" width=\"314\" height=\"222\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+  <odeParentPageId>page-mnxkptw8-1mxx7sq6r</odeParentPageId>
+  <pageName>Corto y largo plazo</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Corto y largo plazo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Corto y largo plazo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+      <odeBlockId>block-1774611826046-684jbalp4</odeBlockId>
+      <blockName>Corto plazo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+          <odeBlockId>block-1774611826046-684jbalp4</odeBlockId>
+          <odeIdeviceId>idevice-1774611826045-2zn2it76p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Muchas personas piensan:</p>
+<p>“Es solo unos meses, no pasa nada”.</p>
+<p>Aquí conviene desmontar eso con suavidad:</p>
+<p>A <strong>corto plazo:</strong></p>
+<ul>
+<li>los intereses parecen pequeños</li>
+<li>los riesgos parecen lejanos</li>
+<li>las decisiones parecen reversibles<br /><br /></li>
+</ul>
+<p>Pero:</p>
+<ul>
+<li>algunos costes se concentran al principio</li>
+<li>algunas decisiones no se pueden deshacer tan rápido</li>
+<li>algunos “ya veremos” llegan antes de lo esperado</li>
+</ul>
+<p><br />👉 <strong>Mensaje claro:</strong></p>
+<h4><strong>Que el plazo sea corto no significa que sea irrelevante.</strong></h4>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774611826045-2zn2it76p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Muchas personas piensan:</p>\n<p>“Es solo unos meses, no pasa nada”.</p>\n<p>Aquí conviene desmontar eso con suavidad:</p>\n<p>A <strong>corto plazo:</strong></p>\n<ul>\n<li>los intereses parecen pequeños</li>\n<li>los riesgos parecen lejanos</li>\n<li>las decisiones parecen reversibles<br /><br /></li>\n</ul>\n<p>Pero:</p>\n<ul>\n<li>algunos costes se concentran al principio</li>\n<li>algunas decisiones no se pueden deshacer tan rápido</li>\n<li>algunos “ya veremos” llegan antes de lo esperado</li>\n</ul>\n<p><br />👉 <strong>Mensaje claro:</strong></p>\n<h4><strong>Que el plazo sea corto no significa que sea irrelevante.</strong></h4>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+      <odeBlockId>block-1774612203958-u9wg8o8ay</odeBlockId>
+      <blockName>Largo plazo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+          <odeBlockId>block-1774612203958-u9wg8o8ay</odeBlockId>
+          <odeIdeviceId>idevice-1774612203957-acyfsfxf7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ahora vamos a poner un poco de equilibrio… porque no todo lo largo es malo (ni mucho menos).</p>
+<p>El largo plazo tiene algo muy potente:<br />👉 el tiempo multiplica los efectos</p>
+<p>Y lo hace siempre…<br />👉 para bien<br />👉 o para mal</p>
+<p>Es como una bola de nieve:<br />al principio apenas se nota… pero cuando pasa el tiempo, ya no hay quien la pare.</p>
+<p>Pequeñas diferencias que hoy parecen insignificantes…<br />👉 mañana pueden convertirse en algo enorme.</p>
+<p>Aquí entran en juego ideas clave:</p>
+<p>la acumulación<br />la paciencia<br />y ese clásico de la vida financiera:</p>
+<p><br />👉 “<em>esto hoy no se nota… pero ya verás dentro de unos años</em>”</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774612203957-acyfsfxf7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ahora vamos a poner un poco de equilibrio… porque no todo lo largo es malo (ni mucho menos).</p>\n<p>El largo plazo tiene algo muy potente:<br />👉 el tiempo multiplica los efectos</p>\n<p>Y lo hace siempre…<br />👉 para bien<br />👉 o para mal</p>\n<p>Es como una bola de nieve:<br />al principio apenas se nota… pero cuando pasa el tiempo, ya no hay quien la pare.</p>\n<p>Pequeñas diferencias que hoy parecen insignificantes…<br />👉 mañana pueden convertirse en algo enorme.</p>\n<p>Aquí entran en juego ideas clave:</p>\n<p>la acumulación<br />la paciencia<br />y ese clásico de la vida financiera:</p>\n<p><br />👉 “<em>esto hoy no se nota… pero ya verás dentro de unos años</em>”</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+      <odeBlockId>block-1774612568076-e2gy2z82r</odeBlockId>
+      <blockName>Ejemplo: ⏳ Mismo número… ¿misma historia?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+          <odeBlockId>block-1774612568076-e2gy2z82r</odeBlockId>
+          <odeIdeviceId>idevice-1774612568074-o1dpstc3y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br />Imagina que te dicen:<br />👉 3 % nominal anual</p>
+<p>Y que inviertes:<br />👉 1.000 €</p>
+<p>Parece que ya lo tienes todo… pero ahora entra en juego el tiempo.</p>
+<h4> <br />💡 <strong>Caso 1: lo mantienes 3 meses</strong></h4>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 76.8057%;">
+<p>Como el tipo es anual, lo llevamos a trimestre (recuerda nuestro amigo J y sus sobrinos, en este caso i4)</p>
+<p>👉 3 % ÷ 4 = 0,75 % trimestral</p>
+</td>
+<td style="width: 23.1943%;"><img src="{{context_path}}/content/resources/mceclip129.png" width="278" height="143" /></td>
+</tr>
+</tbody>
+</table>
+<p>Ahora lo aplicamos:</p>
+<p>👉 1.000 € × 0,75 % = 7,5 €</p>
+<p>✔️<strong> En 3 meses ganas: 7,5 €</strong></p>
+<h4> </h4>
+<h4><br />💡<strong> Caso 2: lo mantienes 3 años</strong></h4>
+<p><br />Pasamos a trimestres:</p>
+<p>👉 3 años = 12 trimestres</p>
+<p>Y aplicamos el mismo efectivo trimestral de 0,75 % para cada trimestre (3 años 12 trimestres):</p>
+<p>👉 7,5 € por trimestre × 12 = 90 €</p>
+<p>✔️<strong> En 3 años ganas: 90 €</strong></p>
+<h3> <br />😏 ¿Qué ha pasado aquí?</h3>
+<p><br />El número no ha cambiado:<br />👉 3 %</p>
+<p>Pero:</p>
+<p>en 3 meses → <strong>ganas 7,5 €</strong><br />en 3 años → <strong>ganas 90 €</strong><br /> <br />💡 Mensaje clave:</p>
+<p>👉 El porcentaje es el mismo…<br />👉 pero <strong>el tiempo multiplica su efecto.</strong></p>
+<p>Porque el interés no “vive solo”:<br />👉 necesita tiempo para notarse.</p>
+<p> <br />Y aquí ya empieza a quedar claro algo muy potente:</p>
+<p>👉 Un número sin plazo… es un número a medias.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774612568074-o1dpstc3y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br />Imagina que te dicen:<br />👉 3 % nominal anual</p>\n<p>Y que inviertes:<br />👉 1.000 €</p>\n<p>Parece que ya lo tienes todo… pero ahora entra en juego el tiempo.</p>\n<h4> <br />💡 <strong>Caso 1: lo mantienes 3 meses</strong></h4>\n<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 76.8057%;\">\n<p>Como el tipo es anual, lo llevamos a trimestre (recuerda nuestro amigo J y sus sobrinos, en este caso i4)</p>\n<p>👉 3 % ÷ 4 = 0,75 % trimestral</p>\n</td>\n<td style=\"width: 23.1943%;\"><img src=\"{{context_path}}/content/resources/mceclip129.png\" width=\"278\" height=\"143\" /></td>\n</tr>\n</tbody>\n</table>\n<p>Ahora lo aplicamos:</p>\n<p>👉 1.000 € × 0,75 % = 7,5 €</p>\n<p>✔️<strong> En 3 meses ganas: 7,5 €</strong></p>\n<h4> </h4>\n<h4><br />💡<strong> Caso 2: lo mantienes 3 años</strong></h4>\n<p><br />Pasamos a trimestres:</p>\n<p>👉 3 años = 12 trimestres</p>\n<p>Y aplicamos el mismo efectivo trimestral de 0,75 % para cada trimestre (3 años 12 trimestres):</p>\n<p>👉 7,5 € por trimestre × 12 = 90 €</p>\n<p>✔️<strong> En 3 años ganas: 90 €</strong></p>\n<h3> <br />😏 ¿Qué ha pasado aquí?</h3>\n<p><br />El número no ha cambiado:<br />👉 3 %</p>\n<p>Pero:</p>\n<p>en 3 meses → <strong>ganas 7,5 €</strong><br />en 3 años → <strong>ganas 90 €</strong><br /> <br />💡 Mensaje clave:</p>\n<p>👉 El porcentaje es el mismo…<br />👉 pero <strong>el tiempo multiplica su efecto.</strong></p>\n<p>Porque el interés no “vive solo”:<br />👉 necesita tiempo para notarse.</p>\n<p> <br />Y aquí ya empieza a quedar claro algo muy potente:</p>\n<p>👉 Un número sin plazo… es un número a medias.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+      <odeBlockId>block-1774613890633-tlk6jtue6</odeBlockId>
+      <blockName>⚠️ Ojo con el tiempo… y con las unidades</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+          <odeBlockId>block-1774613890633-tlk6jtue6</odeBlockId>
+          <odeIdeviceId>idevice-1774613890630-n4l0txuba</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Hay algo que no podemos perder de vista nunca:</strong></p>
+<h4>👉 el tipo de interés y el tiempo tienen que hablar el mismo idioma.</h4>
+<p>Es decir:</p>
+<p>si el tipo es anual → el tiempo debe estar en años<br />si el tipo es trimestral → el tiempo en trimestres<br />Porque si no… empezamos a mezclar cosas que no son comparables.</p>
+<p> <br />Pero aquí viene lo realmente importante:</p>
+<p>💥 <strong>El interés efectivo anual NO es proporcional al tiempo.</strong></p>
+<p>Esto significa que <strong>no vale hacer reglas de tres</strong> del tipo:<br />👉 “si en 3 meses es X, en 12 meses será 4X”</p>
+<p>❌ Eso NO funciona así.</p>
+<p> <br />👉 Para pasar de un tanto efectivo de un periodo a otro (por ejemplo, de trimestral a anual),<br />no basta con multiplicar o dividir…</p>
+<p>👉 hay que transformar el tipo, y eso implica capitalización.</p>
+<p> <br />💡 Y <strong>aquí es donde entra la herramienta que ya has visto:</strong></p>
+<p>👉 <strong>la calculadora financiera (como la de Gabilos)</strong></p>
+<p>Porque nos permite hacer esta conversión sin complicarnos con fórmulas.</p>
+<p> <br />😏 Mensaje importante (de los de quedarse con él):<br />👉 El tiempo no solo acompaña al tipo…<br />👉 lo condiciona completamente.</p>
+<p>Y por eso:<br />👉 <strong>tipo y tiempo siempre en la misma unidad</strong><br />👉 y si cambias de periodo… toca transformar el tipo, no escalarlo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774613890630-n4l0txuba","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Hay algo que no podemos perder de vista nunca:</strong></p>\n<h4>👉 el tipo de interés y el tiempo tienen que hablar el mismo idioma.</h4>\n<p>Es decir:</p>\n<p>si el tipo es anual → el tiempo debe estar en años<br />si el tipo es trimestral → el tiempo en trimestres<br />Porque si no… empezamos a mezclar cosas que no son comparables.</p>\n<p> <br />Pero aquí viene lo realmente importante:</p>\n<p>💥 <strong>El interés efectivo anual NO es proporcional al tiempo.</strong></p>\n<p>Esto significa que <strong>no vale hacer reglas de tres</strong> del tipo:<br />👉 “si en 3 meses es X, en 12 meses será 4X”</p>\n<p>❌ Eso NO funciona así.</p>\n<p> <br />👉 Para pasar de un tanto efectivo de un periodo a otro (por ejemplo, de trimestral a anual),<br />no basta con multiplicar o dividir…</p>\n<p>👉 hay que transformar el tipo, y eso implica capitalización.</p>\n<p> <br />💡 Y <strong>aquí es donde entra la herramienta que ya has visto:</strong></p>\n<p>👉 <strong>la calculadora financiera (como la de Gabilos)</strong></p>\n<p>Porque nos permite hacer esta conversión sin complicarnos con fórmulas.</p>\n<p> <br />😏 Mensaje importante (de los de quedarse con él):<br />👉 El tiempo no solo acompaña al tipo…<br />👉 lo condiciona completamente.</p>\n<p>Y por eso:<br />👉 <strong>tipo y tiempo siempre en la misma unidad</strong><br />👉 y si cambias de periodo… toca transformar el tipo, no escalarlo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+      <odeBlockId>block-1774614417439-xd3zitg7d</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwb-9v89ox4r3</odePageId>
+          <odeBlockId>block-1774614417439-xd3zitg7d</odeBlockId>
+          <odeIdeviceId>idevice-1774614417437-4wedaujuz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><a href="ideas-clave-del-plazo.html" id="link_0"><img src="{{context_path}}/content/resources/mceclip131.png" /></a><a href="exe-node:page-1774614090006-cfh83kfct" id="link_32"></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774614417437-4wedaujuz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><a href=\"exe-node:page-mnfxiqq2-n6c0o7syf\" id=\"link_0\"><img src=\"{{context_path}}/content/resources/mceclip131.png\" /></a><a href=\"exe-node:page-1774614090006-cfh83kfct\" id=\"link_32\"></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnxkptwc-zmrgsz65h</odePageId>
+  <odeParentPageId>page-mnxkptw8-1mxx7sq6r</odeParentPageId>
+  <pageName>Ideas clave del plazo</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ideas clave del plazo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ideas clave del plazo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Ideas clave del plazo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnxkptwc-zmrgsz65h</odePageId>
+      <odeBlockId>block-1774614124781-76xaiw5yn</odeBlockId>
+      <blockName>Las preguntas que te salvan (aunque no lo parezca)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwc-zmrgsz65h</odePageId>
+          <odeBlockId>block-1774614124781-76xaiw5yn</odeBlockId>
+          <odeIdeviceId>idevice-1774614124780-84kqj4c6d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí está el verdadero truco.<br />No necesitas fórmulas… necesitas hacerte las preguntas correctas.</p>
+<p>Piensa en esto como un pequeño <strong>checklist mental antes de tomar cualquier decisión:</strong></p>
+<p>👉 ¿Durante cuánto tiempo me estoy comprometiendo?<br />👉 ¿Puedo salir antes? ¿Y a qué coste?<br />👉 ¿Cuándo empiezo a pagar… o cuándo empiezo a cobrar?<br />👉 ¿Qué pasa si esto dura más de lo que yo pensaba?<br /></p>
+<p>Nada sofisticado.<br />Pero tremendamente poderoso.</p>
+<p>Porque en <strong>cuanto te haces estas preguntas…</strong><br />👉 dejas de mirar solo el número<br />👉 y empiezas a entender la historia completa</p>
+<p>💛 Y ahí es donde de verdad estás tomando el control.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774614124780-84kqj4c6d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí está el verdadero truco.<br />No necesitas fórmulas… necesitas hacerte las preguntas correctas.</p>\n<p>Piensa en esto como un pequeño <strong>checklist mental antes de tomar cualquier decisión:</strong></p>\n<p>👉 ¿Durante cuánto tiempo me estoy comprometiendo?<br />👉 ¿Puedo salir antes? ¿Y a qué coste?<br />👉 ¿Cuándo empiezo a pagar… o cuándo empiezo a cobrar?<br />👉 ¿Qué pasa si esto dura más de lo que yo pensaba?<br /></p>\n<p>Nada sofisticado.<br />Pero tremendamente poderoso.</p>\n<p>Porque en <strong>cuanto te haces estas preguntas…</strong><br />👉 dejas de mirar solo el número<br />👉 y empiezas a entender la historia completa</p>\n<p>💛 Y ahí es donde de verdad estás tomando el control.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnxkptwc-zmrgsz65h</odePageId>
+      <odeBlockId>block-1774614196990-fxdj23c32</odeBlockId>
+      <blockName>Cerramos el plazo con el conejo Hasty…</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnxkptwc-zmrgsz65h</odePageId>
+          <odeBlockId>block-1774614196990-fxdj23c32</odeBlockId>
+          <odeIdeviceId>idevice-1774614196989-npx580tby</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 49.9548%;">
+<p>Si te acuerdas del conejo… no corría porque sí.</p>
+<p>No es que esté nervioso por gusto.</p>
+<p>👉 Corre porque el tiempo no se detiene.</p>
+<p>Avanza. Siempre.<br />Aunque tú no mires el reloj.</p>
+</td>
+<td style="width: 49.9548%;"><img src="{{context_path}}/content/resources/mceclip130.png" /></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<h4>💥<br /><strong>Y en finanzas pasa exactamente lo mismo.</strong></h4>
+<p> <br />👉 El tiempo sigue pasando…<br />👉 inviertas o no<br />👉 decidas o no</p>
+<p><br /></p>
+<p>💥<br />El tiempo importa... un mismo interés…<br />puede dar resultados muy distintos según el plazo</p>
+<hr />
+<p><br /></p>
+<p>👉 “Ahora ya entiendes dos piezas clave”</p>
+<p>👉 “cuánto crece… y durante cuánto tiempo”</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 49.9548%;">
+<p>💥<br />Pero hay algo que el conejo no está viendo…</p>
+<p> <br />👉 “Y es lo que puede hacer que todo cambie”</p>
+<p> <br />👉 “El riesgo”</p>
+</td>
+<td style="width: 49.9548%;"><img src="{{context_path}}/content/resources/mceclip0_4.png" /></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<hr />
+<p></p>
+<p>Ahora que entiendes el interés y el plazo…<br />es momento de ver qué puede salir mal</p>
+<p> <br />👉 (Continúa con el siguiente módulo)</p>
+<p> <br />El tiempo siempre corre…<br />la diferencia está en si sabes hacia dónde</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774614196989-npx580tby","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9548%;\">\n<p>Si te acuerdas del conejo… no corría porque sí.</p>\n<p>No es que esté nervioso por gusto.</p>\n<p>👉 Corre porque el tiempo no se detiene.</p>\n<p>Avanza. Siempre.<br />Aunque tú no mires el reloj.</p>\n</td>\n<td style=\"width: 49.9548%;\"><img src=\"{{context_path}}/content/resources/mceclip130.png\" /></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<h4>💥<br /><strong>Y en finanzas pasa exactamente lo mismo.</strong></h4>\n<p> <br />👉 El tiempo sigue pasando…<br />👉 inviertas o no<br />👉 decidas o no</p>\n<p><br /></p>\n<p>💥<br />El tiempo importa... un mismo interés…<br />puede dar resultados muy distintos según el plazo</p>\n<hr />\n<p><br /></p>\n<p>👉 “Ahora ya entiendes dos piezas clave”</p>\n<p>👉 “cuánto crece… y durante cuánto tiempo”</p>\n<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9548%;\">\n<p>💥<br />Pero hay algo que el conejo no está viendo…</p>\n<p> <br />👉 “Y es lo que puede hacer que todo cambie”</p>\n<p> <br />👉 “El riesgo”</p>\n</td>\n<td style=\"width: 49.9548%;\"><img src=\"{{context_path}}/content/resources/mceclip0_4.png\" /></td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<hr />\n<p></p>\n<p>Ahora que entiendes el interés y el plazo…<br />es momento de ver qué puede salir mal</p>\n<p> <br />👉 (Continúa con el siguiente módulo)</p>\n<p> <br />El tiempo siempre corre…<br />la diferencia está en si sabes hacia dónde</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
